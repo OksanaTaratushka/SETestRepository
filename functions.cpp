@@ -1,3 +1,4 @@
+// Updated version: functions and exception handling
 #include "functions.h"
 #include <stdexcept>
 
